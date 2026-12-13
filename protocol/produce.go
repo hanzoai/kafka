@@ -1,10 +1,10 @@
 package protocol
 
 import (
-	log "github.com/hanzoai/kafka/logging"
-	"github.com/hanzoai/kafka/serde"
-	"github.com/hanzoai/kafka/types"
-	"github.com/hanzoai/kafka/utils"
+	log "hanzo.ai/kafka/logging"
+	"hanzo.ai/kafka/serde"
+	"hanzo.ai/kafka/types"
+	"hanzo.ai/kafka/utils"
 )
 
 // ProduceRequest represents the details of a ProduceRequest.

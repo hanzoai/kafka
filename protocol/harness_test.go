@@ -12,9 +12,9 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/hanzoai/kafka/pubsub"
-	"github.com/hanzoai/kafka/types"
-	psembed "github.com/hanzoai/pubsub/embed"
+	"hanzo.ai/kafka/pubsub"
+	"hanzo.ai/kafka/types"
+	psembed "hanzo.ai/pubsub/embed"
 	"github.com/nats-io/nats.go"
 	"github.com/twmb/franz-go/pkg/kgo"
 	"github.com/twmb/franz-go/pkg/kmsg"

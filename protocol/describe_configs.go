@@ -3,9 +3,9 @@ package protocol
 import (
 	"strconv"
 
-	log "github.com/hanzoai/kafka/logging"
-	"github.com/hanzoai/kafka/serde"
-	"github.com/hanzoai/kafka/types"
+	log "hanzo.ai/kafka/logging"
+	"hanzo.ai/kafka/serde"
+	"hanzo.ai/kafka/types"
 )
 
 // ResourceType represents the kafka resource type (topic, group, etc.)

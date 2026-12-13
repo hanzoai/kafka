@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/hanzoai/kafka/logging"
+	"hanzo.ai/kafka/logging"
 	"github.com/twmb/franz-go/pkg/kgo"
 )
 

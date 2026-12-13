@@ -5,8 +5,8 @@ import (
 	"reflect"
 	"slices"
 
-	log "github.com/hanzoai/kafka/logging"
-	"github.com/hanzoai/kafka/types"
+	log "hanzo.ai/kafka/logging"
+	"hanzo.ai/kafka/types"
 )
 
 // Encoding is Big Endian as per the protocol

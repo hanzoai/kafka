@@ -5,9 +5,9 @@ import (
 	"os/signal"
 	"syscall"
 
-	log "github.com/hanzoai/kafka/logging"
-	"github.com/hanzoai/kafka/protocol"
-	"github.com/hanzoai/kafka/types"
+	log "hanzo.ai/kafka/logging"
+	"hanzo.ai/kafka/protocol"
+	"hanzo.ai/kafka/types"
 	"github.com/spf13/cobra"
 )
 

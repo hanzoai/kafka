@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/kafka/types"
-	psembed "github.com/hanzoai/pubsub/embed"
+	"hanzo.ai/kafka/types"
+	psembed "hanzo.ai/pubsub/embed"
 	"github.com/twmb/franz-go/pkg/kgo"
 )
 

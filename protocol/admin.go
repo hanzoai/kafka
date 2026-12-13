@@ -7,8 +7,8 @@ import (
 	"sort"
 	"strings"
 
-	log "github.com/hanzoai/kafka/logging"
-	"github.com/hanzoai/kafka/pubsub"
+	log "hanzo.ai/kafka/logging"
+	"hanzo.ai/kafka/pubsub"
 )
 
 // AdminStatus is the response for GET /status
