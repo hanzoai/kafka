@@ -3,7 +3,7 @@ package pubsub
 import (
 	"fmt"
 
-	log "github.com/hanzoai/kafka/logging"
+	log "hanzo.ai/kafka/logging"
 	"github.com/nats-io/nats.go"
 )
 

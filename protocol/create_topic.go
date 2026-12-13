@@ -1,9 +1,9 @@
 package protocol
 
 import (
-	log "github.com/hanzoai/kafka/logging"
-	"github.com/hanzoai/kafka/serde"
-	"github.com/hanzoai/kafka/types"
+	log "hanzo.ai/kafka/logging"
+	"hanzo.ai/kafka/serde"
+	"hanzo.ai/kafka/types"
 	"github.com/nats-io/nats.go"
 )
 

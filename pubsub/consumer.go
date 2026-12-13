@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	log "github.com/hanzoai/kafka/logging"
+	log "hanzo.ai/kafka/logging"
 	"github.com/nats-io/nats.go"
 )
 

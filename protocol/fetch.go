@@ -3,10 +3,10 @@ package protocol
 import (
 	"time"
 
-	log "github.com/hanzoai/kafka/logging"
-	"github.com/hanzoai/kafka/pubsub"
-	"github.com/hanzoai/kafka/serde"
-	"github.com/hanzoai/kafka/types"
+	log "hanzo.ai/kafka/logging"
+	"hanzo.ai/kafka/pubsub"
+	"hanzo.ai/kafka/serde"
+	"hanzo.ai/kafka/types"
 )
 
 // FetchRequest represents the details of a FetchRequest (Version: 12).

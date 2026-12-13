@@ -3,7 +3,7 @@ package compress
 import (
 	"sync"
 
-	log "github.com/hanzoai/kafka/logging"
+	log "hanzo.ai/kafka/logging"
 	"github.com/klauspost/compress/zstd"
 )
 

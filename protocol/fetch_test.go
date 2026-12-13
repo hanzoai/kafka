@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/kafka/pubsub"
+	"hanzo.ai/kafka/pubsub"
 	"github.com/twmb/franz-go/pkg/kmsg"
 )
 

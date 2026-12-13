@@ -4,7 +4,7 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/hanzoai/kafka/types"
+	"hanzo.ai/kafka/types"
 )
 
 func TestParseHeader_NonFlexible(t *testing.T) {

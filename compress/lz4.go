@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"sync"
 
-	log "github.com/hanzoai/kafka/logging"
+	log "hanzo.ai/kafka/logging"
 	"github.com/pierrec/lz4/v4"
 )
 
