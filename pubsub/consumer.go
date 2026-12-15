@@ -17,7 +17,7 @@ func (c *Client) EnsureOffsetBucket(replicas int) error {
 	_, err := c.JS.KeyValue(offsetBucketName)
 	if err != nil {
 		_, err = c.JS.CreateKeyValue(&nats.KeyValueConfig{
-			Bucket:  offsetBucketName,
+			Bucket:   offsetBucketName,
 			Storage:  nats.FileStorage,
 			Replicas: max(replicas, 1),
 		})
