@@ -11,13 +11,15 @@ import (
 
 const offsetBucketName = "kafka-consumer-offsets"
 
-// EnsureOffsetBucket creates the KV bucket for consumer group offsets if it doesn't exist
-func (c *Client) EnsureOffsetBucket() error {
+// EnsureOffsetBucket creates the KV bucket for consumer group offsets if it doesn't exist,
+// kept in `replicas` copies (the same count as the partition streams).
+func (c *Client) EnsureOffsetBucket(replicas int) error {
 	_, err := c.JS.KeyValue(offsetBucketName)
 	if err != nil {
 		_, err = c.JS.CreateKeyValue(&nats.KeyValueConfig{
 			Bucket:  offsetBucketName,
-			Storage: nats.FileStorage,
+			Storage:  nats.FileStorage,
+			Replicas: max(replicas, 1),
 		})
 		if err != nil {
 			return fmt.Errorf("failed to create offset KV bucket: %w", err)

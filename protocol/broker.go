@@ -380,7 +380,7 @@ func (b *Broker) Connect() error {
 		return fmt.Errorf("connect pubsub: %w", err)
 	}
 
-	if err = b.PubSub.EnsureOffsetBucket(); err != nil {
+	if err = b.PubSub.EnsureOffsetBucket(b.Config.StreamReplicas); err != nil {
 		return fmt.Errorf("ensure offset bucket: %w", err)
 	}
 
