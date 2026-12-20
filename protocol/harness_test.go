@@ -12,12 +12,12 @@ import (
 	"time"
 	"unicode"
 
-	"hanzo.ai/kafka/pubsub"
-	"hanzo.ai/kafka/types"
-	psembed "hanzo.ai/pubsub/embed"
 	"github.com/nats-io/nats.go"
 	"github.com/twmb/franz-go/pkg/kgo"
 	"github.com/twmb/franz-go/pkg/kmsg"
+	"hanzo.ai/kafka/pubsub"
+	"hanzo.ai/kafka/types"
+	psembed "hanzo.ai/pubsub/embed"
 )
 
 // stack is one embedded pubsub, a broker over it, and a client connection of

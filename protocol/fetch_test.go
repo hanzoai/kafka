@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"hanzo.ai/kafka/pubsub"
 	"github.com/twmb/franz-go/pkg/kmsg"
+	"hanzo.ai/kafka/pubsub"
 )
 
 func sameOps(got, want map[string]int) bool {

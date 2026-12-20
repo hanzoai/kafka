@@ -5,10 +5,10 @@ import (
 	"os/signal"
 	"syscall"
 
+	"github.com/spf13/cobra"
 	log "hanzo.ai/kafka/logging"
 	"hanzo.ai/kafka/protocol"
 	"hanzo.ai/kafka/types"
-	"github.com/spf13/cobra"
 )
 
 var config = types.Configuration{

@@ -1,10 +1,10 @@
 package protocol
 
 import (
+	"github.com/nats-io/nats.go"
 	log "hanzo.ai/kafka/logging"
 	"hanzo.ai/kafka/serde"
 	"hanzo.ai/kafka/types"
-	"github.com/nats-io/nats.go"
 )
 
 // CreateTopicsResponse represents the response to a topic creation request.

@@ -3,8 +3,8 @@ package pubsub
 import (
 	"fmt"
 
-	log "hanzo.ai/kafka/logging"
 	"github.com/nats-io/nats.go"
+	log "hanzo.ai/kafka/logging"
 )
 
 // Client wraps Hanzo PubSub connection and Hanzo Kafka context

@@ -3,8 +3,8 @@ package compress
 import (
 	"sync"
 
-	log "hanzo.ai/kafka/logging"
 	"github.com/klauspost/compress/zstd"
+	log "hanzo.ai/kafka/logging"
 )
 
 // ZSTDCompressor implements Compressor interface

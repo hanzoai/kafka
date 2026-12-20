@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	log "hanzo.ai/kafka/logging"
 	"github.com/nats-io/nats.go"
+	log "hanzo.ai/kafka/logging"
 )
 
 const offsetBucketName = "kafka-consumer-offsets"

@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/twmb/franz-go/pkg/kgo"
 	"hanzo.ai/kafka/types"
 	psembed "hanzo.ai/pubsub/embed"
-	"github.com/twmb/franz-go/pkg/kgo"
 )
 
 // door is a TCP port that relays every connection to a unix socket, which is

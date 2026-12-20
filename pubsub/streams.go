@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	log "hanzo.ai/kafka/logging"
 	"github.com/nats-io/nats.go"
+	log "hanzo.ai/kafka/logging"
 )
 
 // StreamName returns the Hanzo Kafka name for a topic+partition

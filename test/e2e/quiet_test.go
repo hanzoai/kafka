@@ -7,8 +7,8 @@ import (
 	"sync"
 	"testing"
 
-	"hanzo.ai/kafka/logging"
 	"github.com/twmb/franz-go/pkg/kgo"
+	"hanzo.ai/kafka/logging"
 )
 
 // TestAReceivedFrameIsNotNews holds the broker to one line of restraint: a frame

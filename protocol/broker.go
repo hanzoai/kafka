@@ -9,11 +9,11 @@ import (
 	"sync"
 	"time"
 
+	"github.com/nats-io/nats.go"
 	log "hanzo.ai/kafka/logging"
 	"hanzo.ai/kafka/pubsub"
 	"hanzo.ai/kafka/serde"
 	"hanzo.ai/kafka/types"
-	"github.com/nats-io/nats.go"
 )
 
 // maxRequestSize bounds a single Kafka request frame (128 MiB).

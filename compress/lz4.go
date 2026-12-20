@@ -4,8 +4,8 @@ import (
 	"bytes"
 	"sync"
 
-	log "hanzo.ai/kafka/logging"
 	"github.com/pierrec/lz4/v4"
+	log "hanzo.ai/kafka/logging"
 )
 
 // LZ4Compressor implements Compressor interface

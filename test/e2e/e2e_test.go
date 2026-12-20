@@ -11,13 +11,13 @@ import (
 	"testing"
 	"time"
 
+	natsio "github.com/nats-io/nats.go"
+	"github.com/twmb/franz-go/pkg/kadm"
+	"github.com/twmb/franz-go/pkg/kgo"
 	broker "hanzo.ai/kafka/protocol"
 	"hanzo.ai/kafka/pubsub"
 	"hanzo.ai/kafka/types"
 	psembed "hanzo.ai/pubsub/embed"
-	natsio "github.com/nats-io/nats.go"
-	"github.com/twmb/franz-go/pkg/kadm"
-	"github.com/twmb/franz-go/pkg/kgo"
 )
 
 // stack is one embedded pubsub + one broker over it + a raw verify client.
