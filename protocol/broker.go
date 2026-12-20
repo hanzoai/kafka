@@ -372,10 +372,10 @@ func (b *Broker) Serve() error {
 // it finds, and starts the admin server. It returns as soon as the bus answers,
 // so a host that owns the Kafka listener itself can fail its start on an
 // unreachable bus without waiting on a timer, then call Accept.
-func (b *Broker) Connect() error {
+func (b *Broker) Connect(opts ...nats.Option) error {
 	var err error
 
-	b.PubSub, err = pubsub.NewClient(b.Config.PubSubUrl)
+	b.PubSub, err = pubsub.NewClient(b.Config.PubSubUrl, opts...)
 	if err != nil {
 		return fmt.Errorf("connect pubsub: %w", err)
 	}
