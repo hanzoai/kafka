@@ -42,3 +42,21 @@ func TestConnectForwardsNATSOptions(t *testing.T) {
 		t.Fatalf("unexpected DNS lookup error: %v", err)
 	}
 }
+
+func TestServeForwardsNATSOptions(t *testing.T) {
+	spy := &spyDialer{}
+	b := NewBroker(&types.Configuration{
+		PubSubUrl: "nats://pubsub.zt:4222",
+	})
+	err := b.Serve(nats.SetCustomDialer(spy))
+	if err == nil {
+		b.Shutdown()
+		t.Fatal("expected spy dialer error")
+	}
+	if !spy.called.Load() {
+		t.Fatalf("Serve did not invoke custom dialer; err=%v", err)
+	}
+	if spy.got != "pubsub.zt:4222" {
+		t.Fatalf("custom dialer address = %q, want pubsub.zt:4222", spy.got)
+	}
+}
