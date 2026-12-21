@@ -350,8 +350,8 @@ func (b *Broker) Startup() {
 // Run it in a goroutine when embedding.
 //
 // It is Connect, a TCP listener on Config.BrokerPort, and Accept on it.
-func (b *Broker) Serve() error {
-	if err := b.Connect(); err != nil {
+func (b *Broker) Serve(opts ...nats.Option) error {
+	if err := b.Connect(opts...); err != nil {
 		return err
 	}
 	ln, err := net.Listen("tcp", fmt.Sprintf(":%d", b.Config.BrokerPort))
